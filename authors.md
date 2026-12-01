@@ -21,7 +21,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/lsasim/lsasim/blob/master/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/lsasim/lsasim/blob/v2.1.8/DESCRIPTION)
 
 Matta T, Rutkowski L, Rutkowski D, Liaw Y, Leoncio W (2026). *lsasim:
 Functions to Facilitate the Simulation of Large Scale Assessment Data*.
