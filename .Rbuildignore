@@ -11,3 +11,6 @@ gendat3*
 ^doc$
 ^\.github$
 ^CRAN-SUBMISSION$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$

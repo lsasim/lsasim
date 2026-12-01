@@ -1,6 +1,7 @@
 # lsasim (development version)
 
 * Delinted package (issue #58)
+* Deployed documentation to pkgdown site (issue #56)
 
 # lsasim 2.1.7
 
