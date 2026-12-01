@@ -47,7 +47,7 @@
 
 # lsasim 2.0.2
 
-* Solves [Issue #11](https://github.com/tmatta/lsasim/issues/11), which was causing `item_gen()` to produce out-of-bounds item difficulties in some situations.
+* Solves [Issue #11](https://github.com/lsasim/lsasim/issues/11), which was causing `item_gen()` to produce out-of-bounds item difficulties in some situations.
 
 # lsasim 2.0.1
 
