@@ -1,5 +1,5 @@
 context("item_gen on polythomous cases")
-# GitHub context: https://github.com/tmatta/lsasim/issues/40
+# GitHub context: https://github.com/lsasim/lsasim/issues/40
 
 n_items <- 30
 set.seed(345)

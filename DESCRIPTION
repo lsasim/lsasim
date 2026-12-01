@@ -1,6 +1,6 @@
 Package: lsasim
 Title: Functions to Facilitate the Simulation of Large Scale Assessment Data
-Version: 2.1.7.9005
+Version: 2.1.7.9006
 Date: 2026-11-02
 Authors@R: c(
   person("Tyler", "Matta",
@@ -18,8 +18,8 @@ Authors@R: c(
   person("Sinan", "Yavuz", role = "ctb"),
   person("Paul", "Bailey", role = "ctb")
   )
-URL: https://github.com/tmatta/lsasim, https://lsasim.github.io/lsasim/
-BugReports: https://github.com/tmatta/lsasim/issues
+URL: https://github.com/lsasim/lsasim, https://lsasim.github.io/lsasim/
+BugReports: https://github.com/lsasim/lsasim/issues
 Description: Provides functions to simulate data from large-scale educational
   assessments, including background questionnaire data and cognitive item
   responses that adhere to a multiple-matrix sampled design. The theoretical

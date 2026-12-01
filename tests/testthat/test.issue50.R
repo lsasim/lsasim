@@ -1,4 +1,4 @@
-# Adapted from https://github.com/tmatta/lsasim/issues/50#issue-2254039296
+# Adapted from https://github.com/lsasim/lsasim/issues/50#issue-2254039296
 
 # Data and subset
 set.seed(8078908)
