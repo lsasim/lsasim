@@ -3,7 +3,7 @@ template:
   bootstrap: 5
 navbar:
   structure:
-    left: [home, intro, reference, articles, wiki]  # Add wiki here
+    left: [home, intro, reference, articles, news, wiki]  # Add "news" for changelog
     right: [github]
   components:
     wiki:
