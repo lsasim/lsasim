@@ -1,3 +1,5 @@
+# lsasim (development version)
+
 # lsasim 2.1.8
 
 * Delinted package (issue #58)
