@@ -1,14 +1,14 @@
 Dear CRAN Team,
 this is a resubmission of package 'lsasim'. I have added the following changes:
 
-* Adjust test expectations to new `str()` behavior (issue #53)
-* `DESCRIPTION` now includes a URL
-* Adapted documentation to Roxygen2 version 8
+* Delinted package (issue #58)
+* Deployed documentation to pkgdown site (issue #56)
+* Migrated repository to lsasim/lsasim (issue #62)
 
 Please upload to CRAN.
 Best, Waldir
 
-# Package lsasim 2.1.7
+# Package lsasim 2.1.8
 
 Reporting is done by packager version 1.15.3
 
