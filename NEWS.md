@@ -2,6 +2,7 @@
 
 * Delinted package (issue #58)
 * Deployed documentation to pkgdown site (issue #56)
+* Migrated repository to lsasim/lsasim (issue #62)
 
 # lsasim 2.1.7
 
