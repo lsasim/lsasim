@@ -1,4 +1,11 @@
 url: https://lsasim.github.io/lsasim/
 template:
   bootstrap: 5
-
+navbar:
+  structure:
+    left: [home, intro, reference, articles, wiki]  # Add wiki here
+    right: [github]
+  components:
+    wiki:
+      text: "Wiki"
+      href: "https://github.com/lsasim/lsasim/wiki"
