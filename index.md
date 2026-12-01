@@ -26,7 +26,7 @@ In the spirit of the open science movement, `lsasim` (pronounced
 v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html). lsasim is not being
 actively developed, but PRs introducing new features will be considered,
 and bug reports will be addressed by the maintainer. Please use the
-[GitHub issues page](https://github.com/tmatta/lsasim/issues) to report
+[GitHub issues page](https://github.com/lsasim/lsasim/issues) to report
 bugs or request new features.
 
 # Installation
@@ -40,7 +40,7 @@ package, i.e. by issuing the following command in your R prompt:
 install.packages("lsasim")
 ```
 
-[lsasim’s GitHub repository](https://github.com/tmatta/lsasim/) is the
+[lsasim’s GitHub repository](https://github.com/lsasim/lsasim/) is the
 central location for development of the package. Stable and test
 versions of lsasim can be built from this repository, but they are to be
 considered unstable and are not guaranteed to work properly. The
@@ -54,11 +54,11 @@ the following command in you R terminal:
 
 ``` r
 
-remotes::install_github("tmatta/lsasim", ref = "master")  # "ref" can be any branch, tag or commit
+remotes::install_github("lsasim/lsasim", ref = "master")  # "ref" can be any branch, tag or commit
 ```
 
 Package releases can also be downloaded as compressed files from
-<https://github.com/tmatta/lsasim/releases>. These files can be
+<https://github.com/lsasim/lsasim/releases>. These files can be
 installed in R using the
 [`install.packages()`](https://rdrr.io/r/utils/install.packages.html)
 command with the downloaded file path as argument.
@@ -68,7 +68,7 @@ command with the downloaded file path as argument.
 There are several sources of information that help a user get started
 with `lsasim` and discover its most important features. The package’s
 official repository hosts a
-[Wiki](https://github.com/tmatta/lsasim/wiki); Once `lsasim` is
+[Wiki](https://github.com/lsasim/lsasim/wiki); Once `lsasim` is
 installed in your machine, you can also issue the command
 [`help("lsasim")`](https://lsasim.github.io/lsasim/reference/lsasim.md)—or
 [`?lsasim`](https://lsasim.github.io/lsasim/reference/lsasim.md) for

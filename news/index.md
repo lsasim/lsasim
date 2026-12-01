@@ -1,11 +1,13 @@
 # Changelog
 
-## lsasim (development version)
+## lsasim 2.1.8
 
 - Delinted package (issue
-  [\#58](https://github.com/tmatta/lsasim/issues/58))
+  [\#58](https://github.com/lsasim/lsasim/issues/58))
 - Deployed documentation to pkgdown site (issue
-  [\#56](https://github.com/tmatta/lsasim/issues/56))
+  [\#56](https://github.com/lsasim/lsasim/issues/56))
+- Migrated repository to lsasim/lsasim (issue
+  [\#62](https://github.com/lsasim/lsasim/issues/62))
 
 ## lsasim 2.1.7
 
@@ -13,7 +15,7 @@ CRAN release: 2026-11-02
 
 - Adjust test expectations to new
   [`str()`](https://rdrr.io/r/utils/str.html) behavior (issue
-  [\#53](https://github.com/tmatta/lsasim/issues/53))
+  [\#53](https://github.com/lsasim/lsasim/issues/53))
 - `DESCRIPTION` now includes a URL
 - Adapted documentation to Roxygen2 version 8
 
@@ -25,11 +27,11 @@ CRAN release: 2025-01-22
   [`cluster_gen()`](https://lsasim.github.io/lsasim/reference/cluster_gen.md)
 - Improved documentation of
   [`cluster_gen()`](https://lsasim.github.io/lsasim/reference/cluster_gen.md)
-  (issue [\#52](https://github.com/tmatta/lsasim/issues/52))
+  (issue [\#52](https://github.com/lsasim/lsasim/issues/52))
 - Improved Markdown formatting of documentation everywhere
 - Allow simultaneous specification of `cat_prop` and `rho` on
   [`cluster_gen()`](https://lsasim.github.io/lsasim/reference/cluster_gen.md)
-  (issue [\#51](https://github.com/tmatta/lsasim/issues/51))
+  (issue [\#51](https://github.com/lsasim/lsasim/issues/51))
 
 ## lsasim 2.1.5
 
@@ -38,10 +40,10 @@ CRAN release: 2024-05-06
 - Fixed
   [`block_design()`](https://lsasim.github.io/lsasim/reference/block_design.md)
   for non-sequential items (issue
-  [\#50](https://github.com/tmatta/lsasim/issues/50))
+  [\#50](https://github.com/lsasim/lsasim/issues/50))
 - Fixed typos in documentation
 - Re-implemented continuous integration routine (issue
-  [\#47](https://github.com/tmatta/lsasim/issues/47))
+  [\#47](https://github.com/lsasim/lsasim/issues/47))
 
 ## lsasim 2.1.4
 
@@ -56,7 +58,7 @@ CRAN release: 2023-03-28
 
 - Fixes generation of thresholds on
   [`item_gen()`](https://lsasim.github.io/lsasim/reference/item_gen.md)
-  (issue [\#48](https://github.com/tmatta/lsasim/issues/48))
+  (issue [\#48](https://github.com/lsasim/lsasim/issues/48))
 - Refactored usage of [`class()`](https://rdrr.io/r/base/class.html) on
   if-statements
 
@@ -80,18 +82,18 @@ CRAN release: 2021-06-23
   (with `questionnaire_gen`) in a cluster sampling structure.
 - Package description now includes a literary reference for the
   theoretical framework behind the package (issue
-  [\#38](https://github.com/tmatta/lsasim/issues/38), pull request
-  [\#42](https://github.com/tmatta/lsasim/issues/42))
+  [\#38](https://github.com/lsasim/lsasim/issues/38), pull request
+  [\#42](https://github.com/lsasim/lsasim/issues/42))
 - Fixes item parameter generation by `irt_gen` when the guessing
   parameter is larger than zero (issue
-  [\#40](https://github.com/tmatta/lsasim/issues/40))
+  [\#40](https://github.com/lsasim/lsasim/issues/40))
 
 ## lsasim 2.0.2
 
 CRAN release: 2020-09-10
 
-- Solves [Issue](https://github.com/tmatta/lsasim/issues/11)
-  [\#11](https://github.com/tmatta/lsasim/issues/11), which was causing
+- Solves [Issue](https://github.com/lsasim/lsasim/issues/11)
+  [\#11](https://github.com/lsasim/lsasim/issues/11), which was causing
   [`item_gen()`](https://lsasim.github.io/lsasim/reference/item_gen.md)
   to produce out-of-bounds item difficulties in some situations.
 

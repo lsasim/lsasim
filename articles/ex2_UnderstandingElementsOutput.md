@@ -10,7 +10,7 @@ library(lsasim)
 packageVersion("lsasim")
 ```
 
-    [1] '2.1.7.9005'
+    [1] '2.1.8'
 
 ``` r
 

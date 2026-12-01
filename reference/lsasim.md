@@ -46,9 +46,11 @@ vignettes by issuing `browseVignettes("lsasim")` in your R terminal.
 
 Useful links:
 
-- <https://github.com/tmatta/lsasim>
+- <https://github.com/lsasim/lsasim>
 
-- Report bugs at <https://github.com/tmatta/lsasim/issues>
+- <https://lsasim.github.io/lsasim/>
+
+- Report bugs at <https://github.com/lsasim/lsasim/issues>
 
 ## Author
 
