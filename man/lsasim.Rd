@@ -51,6 +51,7 @@ latent variable. Used by \code{questionnaire_gen}
 Useful links:
 \itemize{
   \item \url{https://github.com/lsasim/lsasim}
+  \item \url{https://lsasim.github.io/lsasim/}
   \item Report bugs at \url{https://github.com/lsasim/lsasim/issues}
 }
 

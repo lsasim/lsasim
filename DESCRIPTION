@@ -1,7 +1,7 @@
 Package: lsasim
 Title: Functions to Facilitate the Simulation of Large Scale Assessment Data
-Version: 2.1.7.9006
-Date: 2026-11-02
+Version: 2.1.8
+Date: 2026-12-01
 Authors@R: c(
   person("Tyler", "Matta",
          email = "tyler.matta@gmail.com", role = "aut"),
