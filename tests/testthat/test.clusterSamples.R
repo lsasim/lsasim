@@ -965,6 +965,53 @@ test_that("Rho works for together questionnaires", {
   expect_equivalent(anova(df4, print = FALSE)$pop$q2["sigma2_hat.q2"], 81, .1)
 })
 
+test_that("SE of rho works for varying cluster sizes", {
+  set.seed(12334)
+  n7 <- list(school = 10, student = ranges(10, 50))
+  r5 <- cluster_gen(n7, rho = c(0.005, 0.01, 0.85), verbose = FALSE)
+  expect_warning(res <- anova(r5, print = FALSE), NA)
+  se_vals <- vapply(
+    res$population_estimates,
+    function(est) unname(est[grepl("^se_rho", names(est))]),
+    numeric(1)
+  )
+  expect_true(all(is.finite(se_vals) & se_vals > 0))
+  expect_equal(
+    unname(res$population_estimates$q1["se_rho.q1"]),
+    calc_se_rho(
+      unname(res$population_estimates$q1["rho_hat.q1"]),
+      summary(r5, print = "none")$school$n_j,
+      10
+    )
+  )
+
+  res_no_se <- anova(r5, print = FALSE, calc.se = FALSE)
+  expect_true("se_rho" %in% names(res_no_se$population_estimates$q1))
+  expect_true(is.na(res_no_se$population_estimates$q1[["se_rho"]]))
+
+  n_j <- c(10, 20, 30, 40)
+  expect_equal(
+    calc_se_rho(0.3, n_j, 4),
+    0.2036803562,
+    tolerance = 1e-8
+  )
+  expect_equal(
+    calc_se_rho(0.3, rep(20, 4), 4),
+    (1 - 0.3) * (1 + 19 * 0.3) * sqrt(2 / (20 * 19 * 3))
+  )
+
+  set.seed(42)
+  r_tog <- cluster_gen(
+    list(school = 5, student = ranges(10, 25)),
+    rho = 0.4,
+    separate_questionnaires = FALSE,
+    verbose = FALSE
+  )
+  expect_warning(res_tog <- anova(r_tog, print = FALSE), NA)
+  expect_true(is.finite(res_tog$population_estimates$q1["se_rho.q1"]))
+  expect_gt(res_tog$population_estimates$q1["se_rho.q1"], 0)
+})
+
 # Adding cor_matrix and cat_prop to cluster_gen ===============================
 context("Passing cor_matrix and cat_prop from cluster_gen to questionnaire_gen")
 cl_gen_cor <- function(n, mx, nX = 0, nW = 0, sep = TRUE) {

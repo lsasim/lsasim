@@ -10,7 +10,12 @@
 #' @return Printed ANOVA table or list of parameters
 #' @note  If the rhos for different levels are varied in scale, the generated
 #'   rho will be less accurate.
-#' @references Snijders, T. A. B., & Bosker, R. J. (1999). Multilevel
+#' @references
+#' Donner, A. (1986). A review of inference procedures for the intraclass
+#'   correlation coefficient in the one-way random effects model. International
+#'   Statistical Review, 54(1), 67-82.
+#'
+#' Snijders, T. A. B., & Bosker, R. J. (1999). Multilevel
 #'   Analysis. Sage Publications.
 #' @seealso [summary.lsasimcluster()]
 #' @importFrom stats anova
@@ -56,21 +61,10 @@ anova.lsasimcluster <- function(object, print = TRUE, calc.se = TRUE, ...) {
       for (x in X) {
         tau2_hat <- max(s2_between[x] - s2_within[x] / ds$n_tilde, 0)
         rho_hat <- intraclass_cor(tau2_hat, sigma2_hat[x])
-        if (stats::var(ds$n_j) == 0) {
-          if (calc.se) {
-            se_rho <- calc_se_rho(rho_hat, ds$n_j, ds$N)
-          } else {
-            se_rho <- NA
-          }
+        if (calc.se) {
+          se_rho <- calc_se_rho(rho_hat, ds$n_j, ds$N)
         } else {
           se_rho <- NA
-          if (calc.se) {
-            warning(
-              "SE not yet implemented for different ",
-              "sample sizes. You can set calc.se=FALSE ",
-              "to get rid of this message."
-            )
-          }
         }
         out$population_estimates[[x]] <- c(
           sigma2_hat = sigma2_hat[x],

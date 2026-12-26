@@ -17,6 +17,10 @@ calc_se_rho(rho, n_j, N)
 Calculate Standard Error of Intraclass Correlation
 }
 \references{
+Donner, A. (1986). A review of inference procedures for the intraclass
+correlation coefficient in the one-way random effects model. International
+Statistical Review, 54(1), 67-82.
+
 Snijders, T. A. B., & Bosker, R. J. (1999). Multilevel
 Analysis. Sage Publications.
 }
